@@ -5,6 +5,7 @@
 **做的小东西**
 
 - [作决定](https://zuojueding.top) — 纠结二选一的时候，让十六台决定机器替你摇出一个结果；没有账号、不收集输入
+- [文档压缩工具](https://zuojueding.top/docxpress.html) — 微信小程序与 Windows/Mac 客户端，压体积并清掉作者与修订记录
 - [AI 热点周刊](https://zuojueding.top/articles/) — 每周一期，只写已公开的事实并逐条标注来源
 - [为什么会有这些工具](https://zuojueding.top/about.html) — 站点口径与联系方式
 
